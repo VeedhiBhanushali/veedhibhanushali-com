@@ -574,6 +574,36 @@ html.lenis{scroll-behavior:auto}
   .bnr-pill{font-size:2.6cqw;padding:1.6cqw 2.4cqw}.bnr-pill > i{width:1.8cqw;height:1.8cqw}
   .bnr-pill.srcs{padding:1cqw}.srcs span{font-size:2.2cqw;padding:1.1cqw 1.7cqw}
 }
+
+/* Bridge: four stages along one arch */
+.bnr-br{background:radial-gradient(95% 125% at 50% 0%,#5C94FF 0%,#2E6CF3 46%,#1D53D4 100%)}
+.bnr-br::before{background-image:radial-gradient(rgba(255,255,255,.17) 1px,transparent 1.3px);-webkit-mask-image:radial-gradient(70% 90% at 50% 30%,#000 10%,transparent 78%);mask-image:radial-gradient(70% 90% at 50% 30%,#000 10%,transparent 78%)}
+.br-arch{position:absolute;inset:0;z-index:1;width:100%;height:100%;overflow:visible}
+.br-arch path{fill:none;stroke-linecap:round}
+.br-arch .track{stroke:rgba(255,255,255,.16);stroke-width:30}
+.br-arch .lit{stroke:#fff;stroke-width:6}
+.br-key{position:absolute;z-index:3;left:50%;top:37.8%;translate:-50% -50%;width:9cqw;height:9cqw;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 0 0 1.3cqw rgba(255,255,255,.16),0 2.4cqw 4.6cqw -1.6cqw rgba(8,25,90,.55);transition:scale .6s cubic-bezier(.34,1.56,.64,1)}
+.br-key svg{width:54%;height:54%}
+.br-st{position:absolute;z-index:3;translate:-50% -50%;display:inline-flex;align-items:center;gap:.9cqw;padding:.85cqw 1.6cqw .85cqw .85cqw;border-radius:99px;background:rgba(255,255,255,.17);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.3);font:600 1.6cqw/1 var(--sans);color:#fff;white-space:nowrap}
+.br-st i{display:grid;place-items:center;width:2.4cqw;height:2.4cqw;border-radius:50%;background:#fff;color:#2E6CF3;font:700 1.3cqw/1 var(--sans);font-style:normal}
+.br-st i svg{width:64%;height:64%}
+.br-st small{font:inherit}
+.br-st.on{background:#fff;color:#1D53D4;box-shadow:0 0 0 .9cqw rgba(255,255,255,.18),0 1.8cqw 3.4cqw -1.2cqw rgba(8,25,90,.6)}
+.br-st.on i{background:#2E6CF3;color:#fff}
+.br-st.s1{left:14.7%;top:75.6%}.br-st.s2{left:29.4%;top:47.9%}.br-st.s3{left:70.6%;top:47.9%}.br-st.s4{left:85.3%;top:75.6%}
+.br-card{position:absolute;z-index:4;left:50%;bottom:9%;translate:-50% 0;width:46%;padding:1.9cqw 2.2cqw;border-radius:1.8cqw;background:#fff;color:#141414;font-family:var(--sans);box-shadow:0 3cqw 6cqw -2.4cqw rgba(8,25,90,.65);transition:translate 1s cubic-bezier(.16,1,.3,1)}
+.br-top{display:flex;align-items:center;gap:1.2cqw;font:650 1.95cqw/1.2 var(--sans);letter-spacing:-.015em}
+.br-box{flex:none;width:2.2cqw;height:2.2cqw;border-radius:.6cqw;box-shadow:inset 0 0 0 .25cqw #2E6CF3}
+.br-meta{display:flex;align-items:center;gap:1cqw;margin-top:1.1cqw;padding-left:3.4cqw;font:500 1.45cqw/1.2 var(--sans);color:rgba(20,20,20,.55);min-width:0}
+.br-meta em{flex:none;padding:.45cqw .9cqw;border-radius:99px;background:#FEF3C7;color:#B45309;font-style:normal;font-weight:600}
+.br-meta span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (hover:hover){.work:hover .br-card{translate:-50% -7%}.work:hover .br-key{scale:1.08}}
+@container (max-width:460px){
+  .br-st{font-size:2.5cqw;gap:1.2cqw;padding:1.2cqw 2.2cqw 1.2cqw 1.2cqw}.br-st i{width:3.5cqw;height:3.5cqw;font-size:2cqw}.br-st small{display:none}
+  .br-key{width:12cqw;height:12cqw}
+  .br-card{width:52%;padding:2.8cqw 3cqw;border-radius:2.6cqw}.br-top{font-size:2.9cqw;gap:1.6cqw}.br-box{width:3.2cqw;height:3.2cqw}
+  .br-meta{padding-left:0;margin-top:1.6cqw;font-size:2.3cqw}.br-meta span{display:none}
+}
 </style>
 <script>(function(){var d=document.documentElement;if(!matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('motion');setTimeout(function(){if(!window.gsap)d.classList.remove('motion')},4000)}})();</script>
 </head>
@@ -699,7 +729,7 @@ html.lenis{scroll-behavior:auto}
           <ul class="chips"><li style="--cc:#FBF0D2"><b>4</b> public data sources</li><li style="--cc:#FBF0D2"><b>50,153</b> FCC registrations</li><li style="--cc:#FBF0D2"><b>221.9K</b> medical device reports</li></ul>
         </div>
       </a>
-      <a class="work" data-bubble href="https://github.com/VeedhiBhanushali/Phia-wardrobes" target="_blank" rel="noopener">
+      <a class="work" data-bubble href="https://phia-wardrobe-intelligence.vercel.app" target="_blank" rel="noopener">
         <div class="work-media" style="--bg-m:#E6E7FF"><img class="b" src="assets/projects/wardrobe-iq.png" alt="Wardrobe IQ screens: a wardrobe view and an Ask Phia chat with recommended jackets" loading="lazy"></div>
         <div class="work-body">
           <div class="work-head"><h3>Wardrobe IQ<span class="arr">↗</span></h3></div>
@@ -708,7 +738,18 @@ html.lenis{scroll-behavior:auto}
         </div>
       </a>
       <a class="work" data-bubble href="https://bridged.vercel.app" target="_blank" rel="noopener">
-        <div class="work-media" style="--bg-m:#FDFCFA"><img class="r" src="assets/projects/bridge.jpg" alt="Bridge app on a phone: Good morning, with Personal and Career progress" loading="lazy"></div>
+        <div class="work-media bnr bnr-br" role="img" aria-label="Bridge: a four-stage roadmap for international students, from applying to CPT and OPT">
+          <svg class="br-arch" viewBox="0 0 1600 900" aria-hidden="true"><path class="track" d="M165 900 A640 640 0 0 1 1435 900"/><path class="lit" d="M165 900 A640 640 0 0 1 1435 900"/></svg>
+          <span class="br-key" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4.5 20.5v-9a7.5 7.5 0 0 1 15 0v9h-4.6v-8.6a2.9 2.9 0 0 0-5.8 0v8.6Z" fill="#2E6CF3"/></svg></span>
+          <span class="br-st s1" aria-hidden="true"><i><svg viewBox="0 0 12 12" aria-hidden="true"><path d="m3 6.3 2 2 4-4.6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></i>Applying</span>
+          <span class="br-st s2" aria-hidden="true"><i><svg viewBox="0 0 12 12" aria-hidden="true"><path d="m3 6.3 2 2 4-4.6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></i>Admitted</span>
+          <span class="br-st s3" aria-hidden="true"><i><svg viewBox="0 0 12 12" aria-hidden="true"><path d="m3 6.3 2 2 4-4.6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></i>Studying</span>
+          <span class="br-st s4 on" aria-hidden="true"><i>4</i><span>Career<small> &amp; CPT/OPT</small></span></span>
+          <div class="br-card" aria-hidden="true">
+            <div class="br-top"><span class="br-box"></span>Verify F-1 CPT eligibility</div>
+            <div class="br-meta"><em>Blocks next step</em><span>Before an off-campus offer</span></div>
+          </div>
+        </div>
         <div class="work-body">
           <div class="work-head"><h3>Bridge<span class="arr">↗</span></h3></div>
           <p>A decision platform for international students. 300+ surveys showed information timing, not availability, is the core problem, so I cut social features for timely guidance.</p>
@@ -1436,6 +1477,14 @@ html.lenis{scroll-behavior:auto}
     if (pic) tl.fromTo(pic, pic.classList.contains('bnr-stage') ? { xPercent: 14, opacity: 0 } : { scale: 1.2 },
       { xPercent: 0, scale: 1, opacity: 1, duration: 1.9, ease: EASE, clearProps: 'transform,opacity' }, d);
     if (floats.length) tl.fromTo(floats, { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 1.2, ease: EASE, stagger: 0.1, clearProps: 'transform,opacity' }, d + 0.4);
+    const arch = $('.br-arch .lit', card);
+    if (arch) {
+      const len = arch.getTotalLength();
+      tl.fromTo(arch, { strokeDasharray: len, strokeDashoffset: len }, { strokeDashoffset: 0, duration: 1.7, ease: 'power2.inOut', clearProps: 'strokeDasharray,strokeDashoffset' }, d + 0.3)
+        .fromTo($$('.br-st', card), { scale: 0.55, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.75, ease: 'back.out(2.2)', stagger: 0.34, clearProps: 'transform,opacity' }, d + 0.45)
+        .fromTo($('.br-key', card), { scale: 0.4, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.9, ease: 'back.out(2)', clearProps: 'transform,opacity' }, d + 0.95)
+        .fromTo($('.br-card', card), { y: 26, opacity: 0 }, { y: 0, opacity: 1, duration: 1.2, ease: EASE, clearProps: 'transform,opacity' }, d + 1.15);
+    }
     tl.fromTo(parts, { y: 22, opacity: 0 }, { y: 0, opacity: 1, duration: 1.1, ease: EASE, stagger: 0.05, clearProps: 'transform' }, d + 0.28);
   });
 
